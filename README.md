@@ -29,10 +29,9 @@ Je suis actuellement en apprentissage des langages de programmation et j'amélio
 
 ### Outils
 
-- Antigravity IDE
+- Antigravity
 - Visual Studio Code
-- Cursor
-- Claude Code
+- T3 Code
 
 ### J'apprends actuellement
 
